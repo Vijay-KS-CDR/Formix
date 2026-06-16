@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "FORMIX",
+  "version": "1.0",
+  "description": "Autofill forms intelligently",
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "scripting"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>", "file://*/*"],
+      "js": ["content.js"]
+    }
+  ]
+} 
